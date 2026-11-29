@@ -226,3 +226,7 @@
 	path = moodle/public/mod/survey
 	url = https://github.com/moodlehq/moodle-mod_survey.git
 	branch = main
+[submodule "moodle/public/enrol/autoenrol"]
+	path = moodle/public/enrol/autoenrol
+	url = https://github.com/bobopinna/moodle-enrol_autoenrol.git
+	branch = master
