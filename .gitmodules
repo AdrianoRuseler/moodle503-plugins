@@ -234,3 +234,7 @@
 	path = moodle/public/theme/adaptable
 	url = https://github.com/gjbarnard/moodle-theme_adaptable.git
 	branch = main
+[submodule "moodle/public/course/format/tiles"]
+	path = moodle/public/course/format/tiles
+	url = https://bitbucket.org/dw8/moodle-format_tiles.git
+	branch = moodle51
