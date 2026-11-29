@@ -238,3 +238,7 @@
 	path = moodle/public/course/format/tiles
 	url = https://bitbucket.org/dw8/moodle-format_tiles.git
 	branch = moodle51
+[submodule "moodle/public/mod/bigbluebuttonbn/extension/bnx"]
+	path = moodle/public/mod/bigbluebuttonbn/extension/bnx
+	url = https://github.com/blindsidenetworks-ps/moodle-bbbext_bnx
+	branch = main
