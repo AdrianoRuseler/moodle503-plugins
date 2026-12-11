@@ -242,3 +242,7 @@
 	path = moodle/public/mod/bigbluebuttonbn/extension/bnx
 	url = https://github.com/blindsidenetworks-ps/moodle-bbbext_bnx
 	branch = main
+[submodule "moodle/public/mod/bigbluebuttonbn/extension/bnx_datahub"]
+	path = moodle/public/mod/bigbluebuttonbn/extension/bnx_datahub
+	url = https://github.com/blindsidenetworks-moodle/moodle-bbbext_bnx_datahub.git
+	branch = main
