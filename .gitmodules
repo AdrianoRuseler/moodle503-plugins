@@ -254,3 +254,7 @@
 	path = moodle/public/lib/mathjax
 	url = https://github.com/mathjax/MathJax.git
 	branch = master
+[submodule "moodle/public/mod/kanban"]
+	path = moodle/public/mod/kanban
+	url = https://github.com/bycs-lp/moodle-mod_kanban.git
+	branch = master
