@@ -246,3 +246,7 @@
 	path = moodle/public/mod/bigbluebuttonbn/extension/bnx_datahub
 	url = https://github.com/blindsidenetworks-moodle/moodle-bbbext_bnx_datahub.git
 	branch = main
+[submodule "moodle/public/local/accessibility"]
+	path = moodle/public/local/accessibility
+	url = https://github.com/adamjenkins/moodle-local_accessibility.git
+	branch = main
