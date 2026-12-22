@@ -250,3 +250,7 @@
 	path = moodle/public/local/accessibility
 	url = https://github.com/adamjenkins/moodle-local_accessibility.git
 	branch = main
+[submodule "moodle/public/lib/mathjax"]
+	path = moodle/public/lib/mathjax
+	url = https://github.com/mathjax/MathJax.git
+	branch = master
